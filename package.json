@@ -1,0 +1,13 @@
+{
+  "name": "academic-management-system",
+  "version": "1.0.0",
+  "description": "Root package to run all services",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "dev:mobile": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\" \"npm start --prefix mobile\"",
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend && npm install --prefix mobile"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
